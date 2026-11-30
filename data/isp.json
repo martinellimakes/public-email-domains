@@ -1,0 +1,162 @@
+[
+  {
+    "domain": "blueyonder.co.uk",
+    "provider": "Virgin Media",
+    "category": "isp",
+    "status": "active",
+    "registration": "legacy",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "btinternet.com",
+    "provider": "BT",
+    "category": "isp",
+    "status": "active",
+    "registration": "restricted",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "btopenworld.com",
+    "provider": "BT",
+    "category": "isp",
+    "status": "active",
+    "registration": "unknown",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "ntlworld.com",
+    "provider": "Virgin Media",
+    "category": "isp",
+    "status": "active",
+    "registration": "legacy",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "talk21.com",
+    "provider": "BT",
+    "category": "isp",
+    "status": "active",
+    "registration": "unknown",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "virgin.net",
+    "provider": "Virgin Media",
+    "category": "isp",
+    "status": "active",
+    "registration": "legacy",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "virginmedia.com",
+    "provider": "Virgin Media",
+    "category": "isp",
+    "status": "active",
+    "registration": "legacy",
+    "countries": [
+      "GB"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  },
+  {
+    "domain": "ybb.ne.jp",
+    "provider": "Yahoo Japan",
+    "category": "isp",
+    "status": "active",
+    "registration": "restricted",
+    "countries": [
+      "JP"
+    ],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.yahoo-net.jp/PccMail/s/article/H000011454"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  }
+]

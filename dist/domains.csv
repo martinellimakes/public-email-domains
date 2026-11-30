@@ -1,0 +1,38 @@
+domain,provider,category,status,registration,countries,sources,first_added,last_verified
+blueyonder.co.uk,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
+btinternet.com,BT,isp,active,restricted,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
+btopenworld.com,BT,isp,active,unknown,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
+duck.com,DuckDuckGo,forwarding,active,open,[],"[{""type"":""provider"",""url"":""https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection""},{""type"":""provider"",""url"":""https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/""}]",2026-11-30,2026-11-30
+gmail.com,Google,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://support.google.com/mail/answer/56256""}]",2026-11-30,2026-11-30
+gmx.com,GMX,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://www.gmx.com/""},{""type"":""provider"",""url"":""https://www.gmx.com/mail/create-email-address/""}]",2026-11-30,2026-11-30
+gmx.de,GMX,freemail,active,open,"[""DE""]","[{""type"":""provider"",""url"":""https://www.gmx.net/mail/e-mail-adressen/""}]",2026-11-30,2026-11-30
+gmx.net,GMX,freemail,active,open,"[""DE""]","[{""type"":""provider"",""url"":""https://www.gmx.net/mail/e-mail-adressen/""}]",2026-11-30,2026-11-30
+hotmail.com,Microsoft,freemail,active,unknown,[],"[{""type"":""provider"",""url"":""https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows""}]",2026-11-30,2026-11-30
+icloud.com,Apple,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://support.apple.com/en-ca/118230""},{""type"":""provider"",""url"":""https://support.apple.com/en-gb/guide/icloud/mmdd8d1c5c/icloud""}]",2026-11-30,2026-11-30
+keemail.me,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+live.com,Microsoft,freemail,active,unknown,[],"[{""type"":""provider"",""url"":""https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows""}]",2026-11-30,2026-11-30
+mac.com,Apple,freemail,active,legacy,[],"[{""type"":""provider"",""url"":""https://support.apple.com/en-ca/118230""}]",2026-11-30,2026-11-30
+mail.com,mail.com,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://www.mail.com/mail/domains/""}]",2026-11-30,2026-11-30
+me.com,Apple,freemail,active,legacy,[],"[{""type"":""provider"",""url"":""https://support.apple.com/en-ca/118230""}]",2026-11-30,2026-11-30
+mein.gmx,GMX,freemail,active,open,"[""DE""]","[{""type"":""provider"",""url"":""https://www.gmx.net/mail/e-mail-adressen/""}]",2026-11-30,2026-11-30
+msn.com,Microsoft,freemail,active,unknown,[],"[{""type"":""provider"",""url"":""https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows""}]",2026-11-30,2026-11-30
+naver.com,NAVER,freemail,active,open,"[""KR""]","[{""type"":""provider"",""url"":""https://help.naver.com/service/30029/contents/21160""},{""type"":""provider"",""url"":""https://help.naver.com/service/30029/contents/21515""}]",2026-11-30,2026-11-30
+ntlworld.com,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
+outlook.com,Microsoft,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://support.microsoft.com/en-us/accounts-billing/subscriptions/connecting-a-microsoft-subscription-to-outlook""},{""type"":""provider"",""url"":""https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows""}]",2026-11-30,2026-11-30
+pm.me,Proton,freemail,active,restricted,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""},{""type"":""provider"",""url"":""https://proton.me/support/pm-me-addresses""}]",2026-11-30,2026-11-30
+proton.me,Proton,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""}]",2026-11-30,2026-11-30
+protonmail.ch,Proton,freemail,active,restricted,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""}]",2026-11-30,2026-11-30
+protonmail.com,Proton,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""}]",2026-11-30,2026-11-30
+talk21.com,BT,isp,active,unknown,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
+tuta.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+tuta.io,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+tutamail.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+tutanota.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+tutanota.de,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+virgin.net,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
+virginmedia.com,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
+yahoo.co.jp,Yahoo Japan,freemail,active,open,"[""JP""]","[{""type"":""provider"",""url"":""https://support.yahoo-net.jp/PccMail/s/article/H000011493""}]",2026-11-30,2026-11-30
+yahoo.com,Yahoo,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://help.yahoo.com/kb/account/identify-domain-extension-yahoo-mail-sln2153.html""}]",2026-11-30,2026-11-30
+ybb.ne.jp,Yahoo Japan,isp,active,restricted,"[""JP""]","[{""type"":""provider"",""url"":""https://support.yahoo-net.jp/PccMail/s/article/H000011454""}]",2026-11-30,2026-11-30
+ymail.ne.jp,Yahoo Japan,freemail,active,open,"[""JP""]","[{""type"":""provider"",""url"":""https://support.yahoo-net.jp/SaiMail/s/article/H000015222""}]",2026-11-30,2026-11-30
+yopmail.com,YOPmail,disposable,active,open,[],"[{""type"":""provider"",""url"":""https://yopmail.com/en/""}]",2026-11-30,2026-11-30

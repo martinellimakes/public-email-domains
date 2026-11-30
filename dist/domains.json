@@ -1,0 +1,662 @@
+[
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "blueyonder.co.uk",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Virgin Media",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "btinternet.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "BT",
+    "registration": "restricted",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "btopenworld.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "BT",
+    "registration": "unknown",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "forwarding",
+    "countries": [],
+    "domain": "duck.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "DuckDuckGo",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection"
+      },
+      {
+        "type": "provider",
+        "url": "https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "gmail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Google",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.google.com/mail/answer/56256"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "gmx.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "GMX",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.gmx.com/"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.gmx.com/mail/create-email-address/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "DE"
+    ],
+    "domain": "gmx.de",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "GMX",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.gmx.net/mail/e-mail-adressen/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "DE"
+    ],
+    "domain": "gmx.net",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "GMX",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.gmx.net/mail/e-mail-adressen/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "hotmail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Microsoft",
+    "registration": "unknown",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "icloud.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Apple",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.apple.com/en-ca/118230"
+      },
+      {
+        "type": "provider",
+        "url": "https://support.apple.com/en-gb/guide/icloud/mmdd8d1c5c/icloud"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "keemail.me",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "live.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Microsoft",
+    "registration": "unknown",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "mac.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Apple",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.apple.com/en-ca/118230"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "mail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "mail.com",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.mail.com/mail/domains/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "me.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Apple",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.apple.com/en-ca/118230"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "DE"
+    ],
+    "domain": "mein.gmx",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "GMX",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.gmx.net/mail/e-mail-adressen/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "msn.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Microsoft",
+    "registration": "unknown",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "KR"
+    ],
+    "domain": "naver.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "NAVER",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://help.naver.com/service/30029/contents/21160"
+      },
+      {
+        "type": "provider",
+        "url": "https://help.naver.com/service/30029/contents/21515"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "ntlworld.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Virgin Media",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "outlook.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Microsoft",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/connecting-a-microsoft-subscription-to-outlook"
+      },
+      {
+        "type": "provider",
+        "url": "https://support.microsoft.com/en-us/outlook/add-your-outlook-com-account-in-outlook-for-windows"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "pm.me",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Proton",
+    "registration": "restricted",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://proton.me/support/addresses-and-aliases"
+      },
+      {
+        "type": "provider",
+        "url": "https://proton.me/support/pm-me-addresses"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "proton.me",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Proton",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://proton.me/support/addresses-and-aliases"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "protonmail.ch",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Proton",
+    "registration": "restricted",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://proton.me/support/addresses-and-aliases"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "protonmail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Proton",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://proton.me/support/addresses-and-aliases"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "talk21.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "BT",
+    "registration": "unknown",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.bt.com/help/email/bt-email-products"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "tuta.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "tuta.io",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "tutamail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "tutanota.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "tutanota.de",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Tuta",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "virgin.net",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Virgin Media",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "GB"
+    ],
+    "domain": "virginmedia.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Virgin Media",
+    "registration": "legacy",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/broadband/manage-email-account"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.virginmedia.com/help/change-my-virgin-media-email-address"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "JP"
+    ],
+    "domain": "yahoo.co.jp",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Yahoo Japan",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.yahoo-net.jp/PccMail/s/article/H000011493"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [],
+    "domain": "yahoo.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Yahoo",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://help.yahoo.com/kb/account/identify-domain-extension-yahoo-mail-sln2153.html"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "isp",
+    "countries": [
+      "JP"
+    ],
+    "domain": "ybb.ne.jp",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Yahoo Japan",
+    "registration": "restricted",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.yahoo-net.jp/PccMail/s/article/H000011454"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "JP"
+    ],
+    "domain": "ymail.ne.jp",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Yahoo Japan",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://support.yahoo-net.jp/SaiMail/s/article/H000015222"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "disposable",
+    "countries": [],
+    "domain": "yopmail.com",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "YOPmail",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://yopmail.com/en/"
+      }
+    ],
+    "status": "active"
+  }
+]
