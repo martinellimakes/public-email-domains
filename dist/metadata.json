@@ -1,0 +1,13 @@
+{
+  "active_by_category": {
+    "disposable": 1,
+    "forwarding": 1,
+    "freemail": 27,
+    "isp": 8
+  },
+  "canonical_by_status": {
+    "active": 37
+  },
+  "latest_verification": "2026-11-30",
+  "schema_version": 1
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "domain": "duck.com",
+    "provider": "DuckDuckGo",
+    "category": "forwarding",
+    "status": "active",
+    "registration": "open",
+    "countries": [],
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection"
+      },
+      {
+        "type": "provider",
+        "url": "https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/"
+      }
+    ],
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30"
+  }
+]
