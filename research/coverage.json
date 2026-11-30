@@ -2,7 +2,7 @@
   "schema_version": 1,
   "phase": "expansion",
   "last_reviewed": "2026-11-30",
-  "reviewed_markets": ["DE", "GB", "JP", "KR"],
+  "reviewed_markets": ["BR", "DE", "GB", "JP", "KR"],
   "priorities": [
     {"region": "Africa", "focus": "Regional consumer mailbox services and broadband providers"},
     {"region": "Latin America", "focus": "Local-language evidence for regional webmail and legacy ISP domains"},
@@ -15,6 +15,14 @@
     {
       "domain": "googlemail.com",
       "reason": "Confirm current support for existing addresses and country-specific history before publishing."
+    },
+    {
+      "domain": "ibest.com.br",
+      "reason": "Find readable current provider signup, help or terms confirming the exact suffix and whether customers can obtain or retain a mailbox."
+    },
+    {
+      "domain": "ig.com.br",
+      "reason": "Find readable current provider signup, help or terms confirming the exact suffix and whether customers can obtain or retain a mailbox."
     },
     {
       "domain": "ymail.com",

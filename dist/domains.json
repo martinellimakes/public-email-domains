@@ -22,6 +22,28 @@
     "status": "active"
   },
   {
+    "category": "freemail",
+    "countries": [
+      "BR"
+    ],
+    "domain": "bol.com.br",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "UOL",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://email.bol.uol.com.br/paginas-de-ajuda/sobre/configuracoes/imap-pop/configurar-uol-mail-no-iphone.jhtm"
+      },
+      {
+        "type": "provider",
+        "url": "https://produtos.bol.uol.com.br/"
+      }
+    ],
+    "status": "active"
+  },
+  {
     "category": "isp",
     "countries": [
       "GB"
@@ -451,6 +473,28 @@
   },
   {
     "category": "freemail",
+    "countries": [
+      "BR"
+    ],
+    "domain": "terra.com.br",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "Terra Networks Brasil",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://servicos.terra.com.br/terra-mail/planos"
+      },
+      {
+        "type": "provider",
+        "url": "https://www.terra.com.br/avisolegal/terra-mail/"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
     "countries": [],
     "domain": "tuta.com",
     "first_added": "2026-11-30",
@@ -525,6 +569,28 @@
       {
         "type": "provider",
         "url": "https://tuta.com/blog/anonymous-email"
+      }
+    ],
+    "status": "active"
+  },
+  {
+    "category": "freemail",
+    "countries": [
+      "BR"
+    ],
+    "domain": "uol.com.br",
+    "first_added": "2026-11-30",
+    "last_verified": "2026-11-30",
+    "provider": "UOL",
+    "registration": "open",
+    "sources": [
+      {
+        "type": "provider",
+        "url": "https://email.uol.com.br/webmail/como.jhtm"
+      },
+      {
+        "type": "provider",
+        "url": "https://faq.uol.com.br/uolpd/como-eu-crio-um-e-mail-do-uol/"
       }
     ],
     "status": "active"

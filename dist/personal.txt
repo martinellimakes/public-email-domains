@@ -1,4 +1,5 @@
 blueyonder.co.uk
+bol.com.br
 btinternet.com
 btopenworld.com
 duck.com
@@ -23,11 +24,13 @@ proton.me
 protonmail.ch
 protonmail.com
 talk21.com
+terra.com.br
 tuta.com
 tuta.io
 tutamail.com
 tutanota.com
 tutanota.de
+uol.com.br
 virgin.net
 virginmedia.com
 yahoo.co.jp
