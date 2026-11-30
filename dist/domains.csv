@@ -1,5 +1,6 @@
 domain,provider,category,status,registration,countries,sources,first_added,last_verified
 blueyonder.co.uk,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
+bol.com.br,UOL,freemail,active,open,"[""BR""]","[{""type"":""provider"",""url"":""https://email.bol.uol.com.br/paginas-de-ajuda/sobre/configuracoes/imap-pop/configurar-uol-mail-no-iphone.jhtm""},{""type"":""provider"",""url"":""https://produtos.bol.uol.com.br/""}]",2026-11-30,2026-11-30
 btinternet.com,BT,isp,active,restricted,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
 btopenworld.com,BT,isp,active,unknown,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
 duck.com,DuckDuckGo,forwarding,active,open,[],"[{""type"":""provider"",""url"":""https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection""},{""type"":""provider"",""url"":""https://spreadprivacy.com/protect-your-inbox-with-duckduckgo-email-protection/""}]",2026-11-30,2026-11-30
@@ -24,11 +25,13 @@ proton.me,Proton,freemail,active,open,[],"[{""type"":""provider"",""url"":""http
 protonmail.ch,Proton,freemail,active,restricted,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""}]",2026-11-30,2026-11-30
 protonmail.com,Proton,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://proton.me/support/addresses-and-aliases""}]",2026-11-30,2026-11-30
 talk21.com,BT,isp,active,unknown,"[""GB""]","[{""type"":""provider"",""url"":""https://www.bt.com/help/email/bt-email-products""}]",2026-11-30,2026-11-30
+terra.com.br,Terra Networks Brasil,freemail,active,open,"[""BR""]","[{""type"":""provider"",""url"":""https://servicos.terra.com.br/terra-mail/planos""},{""type"":""provider"",""url"":""https://www.terra.com.br/avisolegal/terra-mail/""}]",2026-11-30,2026-11-30
 tuta.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
 tuta.io,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
 tutamail.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
 tutanota.com,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
 tutanota.de,Tuta,freemail,active,open,[],"[{""type"":""provider"",""url"":""https://tuta.com/blog/anonymous-email""}]",2026-11-30,2026-11-30
+uol.com.br,UOL,freemail,active,open,"[""BR""]","[{""type"":""provider"",""url"":""https://email.uol.com.br/webmail/como.jhtm""},{""type"":""provider"",""url"":""https://faq.uol.com.br/uolpd/como-eu-crio-um-e-mail-do-uol/""}]",2026-11-30,2026-11-30
 virgin.net,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
 virginmedia.com,Virgin Media,isp,active,legacy,"[""GB""]","[{""type"":""provider"",""url"":""https://www.virginmedia.com/help/broadband/manage-email-account""},{""type"":""provider"",""url"":""https://www.virginmedia.com/help/change-my-virgin-media-email-address""}]",2026-11-30,2026-11-30
 yahoo.co.jp,Yahoo Japan,freemail,active,open,"[""JP""]","[{""type"":""provider"",""url"":""https://support.yahoo-net.jp/PccMail/s/article/H000011493""}]",2026-11-30,2026-11-30

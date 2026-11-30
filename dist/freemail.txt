@@ -1,3 +1,4 @@
+bol.com.br
 gmail.com
 gmx.com
 gmx.de
@@ -17,11 +18,13 @@ pm.me
 proton.me
 protonmail.ch
 protonmail.com
+terra.com.br
 tuta.com
 tuta.io
 tutamail.com
 tutanota.com
 tutanota.de
+uol.com.br
 yahoo.co.jp
 yahoo.com
 ymail.ne.jp
